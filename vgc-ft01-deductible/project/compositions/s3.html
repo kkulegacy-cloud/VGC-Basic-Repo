@@ -1,0 +1,59 @@
+<template>
+  <style>
+    #root{position:absolute;inset:0;font-family:'Inter',sans-serif;color:#f2fbff;}
+    .stage{position:absolute;inset:0;}
+    .safe{position:absolute;left:120px;top:288px;width:768px;height:960px;}
+    .chip{position:absolute;left:0;top:0;height:60px;padding:0 28px;border-radius:30px;display:flex;align-items:center;
+      font-weight:700;font-size:28px;letter-spacing:.16em;color:#8cdfff;
+      background:rgba(10,30,54,.78);border:2px solid rgba(140,223,255,.5);}
+    .glass{position:absolute;border-radius:44px;
+      background:linear-gradient(150deg,rgba(24,62,104,.82),rgba(13,35,63,.74));
+      border:2px solid rgba(140,223,255,.38);
+      box-shadow:0 36px 80px rgba(3,10,22,.5),inset 0 2px 0 rgba(255,255,255,.28);
+      backdrop-filter:blur(22px);}
+    .ln{display:block;overflow:hidden;padding:0 0 .22em;margin-bottom:-.22em;}
+    .ln>span{display:block;}
+    .acc{color:#8cdfff;}
+    .dim{color:rgba(242,251,255,.62);}
+    .h{position:absolute;left:0;width:768px;font-weight:800;letter-spacing:-.025em;line-height:1.12;}
+
+
+    #s3-t{top:96px;font-size:54px;font-weight:700;letter-spacing:-.015em;line-height:1.22;color:rgba(242,251,255,.66);}
+    #s3-t b{font-weight:800;color:#f2fbff;}
+    #s3-t .hl{color:rgba(242,251,255,.66);}
+    #s3-s1{left:0;top:520px;width:768px;height:190px;}
+    #s3-s2{left:0;top:770px;width:768px;height:190px;}
+    .step .num{position:absolute;left:34px;top:46px;width:96px;height:96px;border-radius:50%;
+      font-weight:800;font-size:46px;display:flex;align-items:center;justify-content:center;}
+    .step .k{position:absolute;left:164px;top:38px;font-weight:800;font-size:32px;letter-spacing:.12em;}
+    .step .v{position:absolute;left:164px;top:86px;font-weight:600;font-size:38px;line-height:1.2;width:570px;}
+    #s3-s1 .num{background:#8cdfff;color:#102945;} #s3-s1 .k{color:#8cdfff;}
+    #s3-s2 .num{background:#d6e4ff;color:#102945;} #s3-s2 .k{color:#d6e4ff;}
+    #s3-arrow{position:absolute;left:62px;top:712px;width:44px;height:56px;}
+
+  </style>
+  <div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
+
+    <div class="stage" id="s3-stage"><div class="safe">
+      <div class="chip" id="s3-chip">PENERANGAN</div>
+      <div class="h" id="s3-t">Deductible ialah jumlah yang <span class="hl" id="s3-h1">anda bayar dulu</span>, sebelum <span class="hl" id="s3-h2">takaful tanggung baki bil yang layak.</span></div>
+      <div class="glass step" id="s3-s1"><div class="num">1</div><div class="k">ANDA BAYAR DULU</div><div class="v">Jumlah deductible</div></div>
+      <svg id="s3-arrow" viewBox="0 0 44 56" fill="none" stroke="#8cdfff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4 V48 M6 32 L22 50 L38 32" id="s3-arpath"/></svg>
+      <div class="glass step" id="s3-s2"><div class="num">2</div><div class="k">TAKAFUL TANGGUNG</div><div class="v">Baki bil yang layak</div></div>
+    </div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#s3-chip", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.05);
+    tl.fromTo("#s3-t", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.15);
+    tl.to("#s3-h1", { color: "#8cdfff", duration: 0.3 }, 0.9);
+    tl.fromTo("#s3-s1", { x: -160, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.9);
+    tl.to("#s3-h1", { color: "rgba(242,251,255,.9)", duration: 0.3 }, 2.1);
+    tl.fromTo("#s3-arrow", { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 2.0);
+    tl.to("#s3-h2", { color: "#d6e4ff", duration: 0.3 }, 2.3);
+    tl.fromTo("#s3-s2", { x: 160, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 2.3);
+    tl.to("#s3-stage", { y: -50, opacity: 0, duration: 0.28, ease: "power2.in" }, 3.9);
+    window.__timelines["s3"] = tl;
+  </script>
+</template>

@@ -1,0 +1,5 @@
+node_modules/
+.hyperframes/
+preview/v1/raw/
+preview/v1/video/
+assets/source/
