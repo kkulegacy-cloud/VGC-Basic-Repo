@@ -1,0 +1,308 @@
+[
+  {
+    "text": "Ada",
+    "start": 0.06,
+    "end": 0.24,
+    "id": "w0"
+  },
+  {
+    "text": "medical",
+    "start": 0.24,
+    "end": 0.65,
+    "id": "w1"
+  },
+  {
+    "text": "card",
+    "start": 0.81,
+    "end": 0.99,
+    "id": "w2"
+  },
+  {
+    "text": "tapi",
+    "start": 1.44,
+    "end": 1.45,
+    "id": "w3"
+  },
+  {
+    "text": "kat",
+    "start": 1.45,
+    "end": 1.69,
+    "id": "w4"
+  },
+  {
+    "text": "counter",
+    "start": 1.69,
+    "end": 2.2,
+    "id": "w5"
+  },
+  {
+    "text": "masih",
+    "start": 2.3,
+    "end": 2.66,
+    "id": "w6"
+  },
+  {
+    "text": "kena",
+    "start": 2.66,
+    "end": 2.98,
+    "id": "w7"
+  },
+  {
+    "text": "bayar.",
+    "start": 2.98,
+    "end": 3.56,
+    "id": "w8"
+  },
+  {
+    "text": "Itu",
+    "start": 3.62,
+    "end": 3.88,
+    "id": "w9"
+  },
+  {
+    "text": "mungkin",
+    "start": 3.88,
+    "end": 4.54,
+    "id": "w10"
+  },
+  {
+    "text": "deductible.",
+    "start": 5.01,
+    "end": 5.72,
+    "id": "w11"
+  },
+  {
+    "text": "Deductible",
+    "start": 5.78,
+    "end": 6.48,
+    "id": "w12"
+  },
+  {
+    "text": "ialah",
+    "start": 6.54,
+    "end": 6.71,
+    "id": "w13"
+  },
+  {
+    "text": "jumlah",
+    "start": 7.16,
+    "end": 7.4,
+    "id": "w14"
+  },
+  {
+    "text": "yang",
+    "start": 7.4,
+    "end": 7.67,
+    "id": "w15"
+  },
+  {
+    "text": "anda",
+    "start": 7.75,
+    "end": 8.04,
+    "id": "w16"
+  },
+  {
+    "text": "bayar",
+    "start": 8.04,
+    "end": 8.4,
+    "id": "w17"
+  },
+  {
+    "text": "dulu",
+    "start": 8.47,
+    "end": 8.8,
+    "id": "w18"
+  },
+  {
+    "text": "sebelum",
+    "start": 8.86,
+    "end": 9.27,
+    "id": "w19"
+  },
+  {
+    "text": "takah",
+    "start": 9.37,
+    "end": 9.64,
+    "id": "w20"
+  },
+  {
+    "text": "full",
+    "start": 9.64,
+    "end": 9.79,
+    "id": "w21"
+  },
+  {
+    "text": "tanggung",
+    "start": 10.2,
+    "end": 10.48,
+    "id": "w22"
+  },
+  {
+    "text": "bagi",
+    "start": 10.48,
+    "end": 10.75,
+    "id": "w23"
+  },
+  {
+    "text": "bil",
+    "start": 10.8,
+    "end": 10.97,
+    "id": "w24"
+  },
+  {
+    "text": "yang",
+    "start": 10.97,
+    "end": 11.24,
+    "id": "w25"
+  },
+  {
+    "text": "layak.",
+    "start": 11.24,
+    "end": 11.64,
+    "id": "w26"
+  },
+  {
+    "text": "Contohnya",
+    "start": 11.7,
+    "end": 12.28,
+    "id": "w27"
+  },
+  {
+    "text": "deductible",
+    "start": 12.28,
+    "end": 13,
+    "id": "w28"
+  },
+  {
+    "text": "5,000",
+    "start": 13.09,
+    "end": 14,
+    "id": "w29"
+  },
+  {
+    "text": "ringgit.",
+    "start": 14,
+    "end": 14.64,
+    "id": "w30"
+  },
+  {
+    "text": "5,000",
+    "start": 14.7,
+    "end": 15.62,
+    "id": "w31"
+  },
+  {
+    "text": "pertama",
+    "start": 15.62,
+    "end": 16.11,
+    "id": "w32"
+  },
+  {
+    "text": "anda",
+    "start": 16.11,
+    "end": 16.39,
+    "id": "w33"
+  },
+  {
+    "text": "bayar.",
+    "start": 16.39,
+    "end": 16.76,
+    "id": "w34"
+  },
+  {
+    "text": "Selebihnya",
+    "start": 16.82,
+    "end": 17.62,
+    "id": "w35"
+  },
+  {
+    "text": "ditanggung",
+    "start": 17.62,
+    "end": 18.48,
+    "id": "w36"
+  },
+  {
+    "text": "ikut",
+    "start": 18.48,
+    "end": 18.82,
+    "id": "w37"
+  },
+  {
+    "text": "hat",
+    "start": 18.82,
+    "end": 19.08,
+    "id": "w38"
+  },
+  {
+    "text": "pelan.",
+    "start": 19.08,
+    "end": 19.56,
+    "id": "w39"
+  },
+  {
+    "text": "Ia",
+    "start": 19.61,
+    "end": 19.7,
+    "id": "w40"
+  },
+  {
+    "text": "bukan",
+    "start": 19.71,
+    "end": 20.03,
+    "id": "w41"
+  },
+  {
+    "text": "deposit,",
+    "start": 20.13,
+    "end": 20.84,
+    "id": "w42"
+  },
+  {
+    "text": "jadi",
+    "start": 21.01,
+    "end": 21.08,
+    "id": "w43"
+  },
+  {
+    "text": "tak",
+    "start": 21.18,
+    "end": 21.32,
+    "id": "w44"
+  },
+  {
+    "text": "dipulangkan.",
+    "start": 21.42,
+    "end": 22.6,
+    "id": "w45"
+  },
+  {
+    "text": "Semak",
+    "start": 22.66,
+    "end": 22.98,
+    "id": "w46"
+  },
+  {
+    "text": "deductible",
+    "start": 22.98,
+    "end": 23.59,
+    "id": "w47"
+  },
+  {
+    "text": "dalam",
+    "start": 24.04,
+    "end": 24.13,
+    "id": "w48"
+  },
+  {
+    "text": "pelan",
+    "start": 24.22,
+    "end": 24.51,
+    "id": "w49"
+  },
+  {
+    "text": "anda.",
+    "start": 24.6,
+    "end": 25.12,
+    "id": "w50"
+  }
+]

@@ -45,15 +45,15 @@
   <script>
     const tl = gsap.timeline({ paused: true });
 
-    tl.fromTo("#s3-chip", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.05);
-    tl.fromTo("#s3-t", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.15);
-    tl.to("#s3-h1", { color: "#8cdfff", duration: 0.3 }, 0.9);
-    tl.fromTo("#s3-s1", { x: -160, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.9);
-    tl.to("#s3-h1", { color: "rgba(242,251,255,.9)", duration: 0.3 }, 2.1);
-    tl.fromTo("#s3-arrow", { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 2.0);
-    tl.to("#s3-h2", { color: "#d6e4ff", duration: 0.3 }, 2.3);
-    tl.fromTo("#s3-s2", { x: 160, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 2.3);
-    tl.to("#s3-stage", { y: -50, opacity: 0, duration: 0.28, ease: "power2.in" }, 3.9);
+    tl.fromTo("#s3-chip", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.0);
+    tl.fromTo("#s3-t", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.0);
+    tl.to("#s3-h1", { color: "#8cdfff", duration: 0.3 }, 1.7);
+    tl.fromTo("#s3-s1", { x: -160, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 1.7);
+    tl.to("#s3-h1", { color: "rgba(242,251,255,.9)", duration: 0.3 }, 3.0);
+    tl.fromTo("#s3-arrow", { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 3.0);
+    tl.to("#s3-h2", { color: "#d6e4ff", duration: 0.3 }, 3.3);
+    tl.fromTo("#s3-s2", { x: 160, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 3.3);
+    tl.to("#s3-stage", { y: -50, opacity: 0, duration: 0.28, ease: "power2.in" }, 5.5);
     window.__timelines["s3"] = tl;
   </script>
 </template>

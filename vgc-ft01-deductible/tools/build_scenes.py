@@ -85,13 +85,13 @@ write(1, 3.0, """
     </div></div>""", f"""
     tl.fromTo("#s1-card", {{ x: -90, opacity: 1 }}, {{ x: 0, opacity: 1, duration: 0.55, ease: "power3.out" }}, 0);
     tl.fromTo("#s1-h .ln:nth-child(1)>span", {{ yPercent: 0 }}, {{ yPercent: 0, duration: 0.01 }}, 0.0);
-    tl.fromTo("#s1-h .ln:nth-child(2)>span", {{ yPercent: 115 }}, {{ yPercent: 0, duration: 0.45, ease: "power4.out" }}, 0.5);
-    tl.fromTo("#s1-h .ln:nth-child(3)>span", {{ yPercent: 115 }}, {{ yPercent: 0, duration: 0.45, ease: "power4.out" }}, 0.95);
-    tl.fromTo("#s1-pay", {{ x: 160, opacity: 0 }}, {{ x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }}, 1.5);
-    tl.fromTo("#s1-coin", {{ scale: 0.4 }}, {{ scale: 1, duration: 0.4, ease: "back.out(2.2)" }}, 1.7);
-    tl.fromTo("#s1-q", {{ scale: 0, rotation: -20, opacity: 0 }}, {{ scale: 1, rotation: 0, opacity: 1, duration: 0.45, ease: "back.out(2.6)" }}, 2.0);
-    tl.to("#s1-q", {{ scale: 1.12, duration: 0.2, yoyo: true, repeat: 1, ease: "sine.inOut" }}, 2.5);
-    {EXIT(1, 2.7)}""")
+    tl.fromTo("#s1-h .ln:nth-child(2)>span", {{ yPercent: 115 }}, {{ yPercent: 0, duration: 0.45, ease: "power4.out" }}, 1.4);
+    tl.fromTo("#s1-h .ln:nth-child(3)>span", {{ yPercent: 115 }}, {{ yPercent: 0, duration: 0.45, ease: "power4.out" }}, 2.5);
+    tl.fromTo("#s1-pay", {{ x: 160, opacity: 0 }}, {{ x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }}, 2.3);
+    tl.fromTo("#s1-coin", {{ scale: 0.4 }}, {{ scale: 1, duration: 0.4, ease: "back.out(2.2)" }}, 2.5);
+    tl.fromTo("#s1-q", {{ scale: 0, rotation: -20, opacity: 0 }}, {{ scale: 1, rotation: 0, opacity: 1, duration: 0.45, ease: "back.out(2.6)" }}, 3.0);
+    tl.to("#s1-stage", {{ y: -50, opacity: 0, duration: 0.28, ease: "power2.in" }}, 3.4);""")
+
 
 # ---------------------------------------------------------------- S2 PERSOALAN 3.0-5.3 (2.3s)
 write(2, 2.3, """
@@ -114,11 +114,12 @@ write(2, 2.3, """
     tl.fromTo("#s2-chip", {{ y: -20, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }}, 0.05);
     tl.fromTo("#s2-panel", {{ y: 120, opacity: 0, scale: 0.94 }}, {{ y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }}, 0);
     tl.fromTo("#s2-ring", {{ x: 90, y: 60, scale: 0.6, opacity: 0 }}, {{ x: 0, y: 0, scale: 1, opacity: 1, duration: 0.6, ease: "back.out(1.8)" }}, 0.15);
-    tl.fromTo("#s2-a .ln>span", {{ yPercent: 115 }}, {{ yPercent: 0, duration: 0.45, ease: "power4.out" }}, 0.3);
-    tl.fromTo("#s2-b .ln>span", {{ yPercent: 115 }}, {{ yPercent: 0, duration: 0.5, ease: "power4.out" }}, 0.7);
-    tl.fromTo("#s2-line", {{ scaleX: 0 }}, {{ scaleX: 1, duration: 0.5, ease: "power3.inOut" }}, 1.1);
-    tl.to("#s2-ring", {{ scale: 1.1, duration: 0.25, yoyo: true, repeat: 1, ease: "sine.inOut" }}, 1.3);
-    {EXIT(2, 2.0)}""")
+    tl.fromTo("#s2-a .ln>span", {{ yPercent: 115 }}, {{ yPercent: 0, duration: 0.45, ease: "power4.out" }}, 0.1);
+    tl.fromTo("#s2-b .ln>span", {{ yPercent: 115 }}, {{ yPercent: 0, duration: 0.5, ease: "power4.out" }}, 0.95);
+    tl.fromTo("#s2-line", {{ scaleX: 0 }}, {{ scaleX: 1, duration: 0.5, ease: "power3.inOut" }}, 1.6);
+    tl.to("#s2-ring", {{ scale: 1.1, duration: 0.25, yoyo: true, repeat: 1, ease: "sine.inOut" }}, 1.8);
+    tl.to("#s2-stage", {{ y: -50, opacity: 0, duration: 0.28, ease: "power2.in" }}, 2.0);""")
+
 
 # ---------------------------------------------------------------- S3 PENERANGAN 5.3-9.5 (4.2s)
 write(3, 4.2, """
@@ -142,15 +143,16 @@ write(3, 4.2, """
       <svg id="s3-arrow" viewBox="0 0 44 56" fill="none" stroke="#8cdfff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4 V48 M6 32 L22 50 L38 32" id="s3-arpath"/></svg>
       <div class="glass step" id="s3-s2"><div class="num">2</div><div class="k">TAKAFUL TANGGUNG</div><div class="v">Baki bil yang layak</div></div>
     </div></div>""", f"""
-    tl.fromTo("#s3-chip", {{ y: -20, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }}, 0.05);
-    tl.fromTo("#s3-t", {{ y: 40, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }}, 0.15);
-    tl.to("#s3-h1", {{ color: "#8cdfff", duration: 0.3 }}, 0.9);
-    tl.fromTo("#s3-s1", {{ x: -160, opacity: 0 }}, {{ x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }}, 0.9);
-    tl.to("#s3-h1", {{ color: "rgba(242,251,255,.9)", duration: 0.3 }}, 2.1);
-    tl.fromTo("#s3-arrow", {{ opacity: 0, y: -16 }}, {{ opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }}, 2.0);
-    tl.to("#s3-h2", {{ color: "#d6e4ff", duration: 0.3 }}, 2.3);
-    tl.fromTo("#s3-s2", {{ x: 160, opacity: 0 }}, {{ x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }}, 2.3);
-    {EXIT(3, 3.9)}""")
+    tl.fromTo("#s3-chip", {{ y: -20, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }}, 0.0);
+    tl.fromTo("#s3-t", {{ y: 40, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }}, 0.0);
+    tl.to("#s3-h1", {{ color: "#8cdfff", duration: 0.3 }}, 1.7);
+    tl.fromTo("#s3-s1", {{ x: -160, opacity: 0 }}, {{ x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }}, 1.7);
+    tl.to("#s3-h1", {{ color: "rgba(242,251,255,.9)", duration: 0.3 }}, 3.0);
+    tl.fromTo("#s3-arrow", {{ opacity: 0, y: -16 }}, {{ opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }}, 3.0);
+    tl.to("#s3-h2", {{ color: "#d6e4ff", duration: 0.3 }}, 3.3);
+    tl.fromTo("#s3-s2", {{ x: 160, opacity: 0 }}, {{ x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }}, 3.3);
+    tl.to("#s3-stage", {{ y: -50, opacity: 0, duration: 0.28, ease: "power2.in" }}, 5.5);""")
+
 
 # ---------------------------------------------------------------- S4 CONTOH 9.5-14.1 (4.6s)
 write(4, 4.6, """
@@ -180,18 +182,19 @@ write(4, 4.6, """
       <div class="h" id="s4-sub">selebihnya ditanggung ikut had pelan.</div>
     </div></div>""", f"""
     const c = {{ v: 0 }};
-    tl.fromTo("#s4-chip", {{ y: -20, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }}, 0.05);
+    tl.fromTo("#s4-chip", {{ y: -20, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }}, 0.1);
     tl.fromTo("#s4-k", {{ y: 30, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }}, 0.15);
-    tl.fromTo("#s4-n", {{ y: 50, opacity: 0, scale: 0.9 }}, {{ y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }}, 0.5);
-    tl.to(c, {{ v: 5000, duration: 0.9, ease: "power2.out", onUpdate: () => {{ document.querySelector("#s4-n").textContent = "RM" + Math.round(c.v).toLocaleString("en-US"); }} }}, 0.6);
-    tl.fromTo("#s4-bar", {{ y: 90, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }}, 1.4);
-    tl.fromTo("#s4-la", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.3 }}, 1.8);
-    tl.fromTo("#s4-fa", {{ scaleX: 0 }}, {{ scaleX: 1, duration: 0.7, ease: "power3.inOut" }}, 1.9);
-    tl.fromTo("#s4-ta", {{ opacity: 0, y: 14 }}, {{ opacity: 1, y: 0, duration: 0.35 }}, 2.3);
-    tl.fromTo("#s4-lb", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.3 }}, 2.9);
-    tl.fromTo("#s4-fb", {{ scaleX: 0 }}, {{ scaleX: 1, duration: 0.7, ease: "power3.inOut" }}, 3.0);
-    tl.fromTo("#s4-sub", {{ opacity: 0, y: 24 }}, {{ opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }}, 2.4);
-    {EXIT(4, 4.3)}""")
+    tl.fromTo("#s4-n", {{ y: 50, opacity: 0, scale: 0.9 }}, {{ y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }}, 1.3);
+    tl.to(c, {{ v: 5000, duration: 0.9, ease: "power2.out", onUpdate: () => {{ document.querySelector("#s4-n").textContent = "RM" + Math.round(c.v).toLocaleString("en-US"); }} }}, 1.4);
+    tl.fromTo("#s4-bar", {{ y: 90, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }}, 2.6);
+    tl.fromTo("#s4-la", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.3 }}, 3.0);
+    tl.fromTo("#s4-fa", {{ scaleX: 0 }}, {{ scaleX: 1, duration: 0.7, ease: "power3.inOut" }}, 3.1);
+    tl.fromTo("#s4-ta", {{ opacity: 0, y: 14 }}, {{ opacity: 1, y: 0, duration: 0.35 }}, 3.2);
+    tl.fromTo("#s4-lb", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.3 }}, 5.0);
+    tl.fromTo("#s4-fb", {{ scaleX: 0 }}, {{ scaleX: 1, duration: 0.7, ease: "power3.inOut" }}, 5.1);
+    tl.fromTo("#s4-sub", {{ opacity: 0, y: 24 }}, {{ opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }}, 5.0);
+    tl.to("#s4-stage", {{ y: -50, opacity: 0, duration: 0.28, ease: "power2.in" }}, 7.3);""")
+
 
 # ---------------------------------------------------------------- S5 BUKAN DEPOSIT 14.1-17.1 (3.0s)
 write(5, 3.0, """
@@ -213,14 +216,15 @@ write(5, 3.0, """
       </div>
       <div class="h" id="s5-b"><span class="ln"><span>jadi tak <span class="acc">dipulangkan.</span></span></span></div>
     </div></div>""", f"""
-    tl.fromTo("#s5-chip", {{ y: -20, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }}, 0.05);
-    tl.fromTo("#s5-a .ln>span", {{ yPercent: 115 }}, {{ yPercent: 0, duration: 0.5, ease: "power4.out" }}, 0.1);
-    tl.fromTo("#s5-tile", {{ y: 100, opacity: 0, scale: 0.94 }}, {{ y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }}, 0.5);
-    tl.fromTo("#s5-b .ln>span", {{ yPercent: 115 }}, {{ yPercent: 0, duration: 0.5, ease: "power4.out" }}, 1.0);
-    tl.fromTo("#s5-slash", {{ strokeDasharray: 290, strokeDashoffset: 290 }}, {{ strokeDashoffset: 0, duration: 0.3, ease: "power3.in" }}, 1.5);
-    tl.to("#s5-tile", {{ x: 10, duration: 0.05, yoyo: true, repeat: 3, ease: "none" }}, 1.8);
-    tl.to("#s5-ret", {{ opacity: 0.35, duration: 0.3 }}, 1.8);
-    {EXIT(5, 2.72)}""")
+    tl.fromTo("#s5-chip", {{ y: -20, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }}, 0.1);
+    tl.fromTo("#s5-a .ln>span", {{ yPercent: 115 }}, {{ yPercent: 0, duration: 0.5, ease: "power4.out" }}, 0.3);
+    tl.fromTo("#s5-tile", {{ y: 100, opacity: 0, scale: 0.94 }}, {{ y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }}, 0.7);
+    tl.fromTo("#s5-b .ln>span", {{ yPercent: 115 }}, {{ yPercent: 0, duration: 0.5, ease: "power4.out" }}, 1.5);
+    tl.fromTo("#s5-slash", {{ strokeDasharray: 290, strokeDashoffset: 290 }}, {{ strokeDashoffset: 0, duration: 0.3, ease: "power3.in" }}, 2.4);
+    tl.to("#s5-tile", {{ x: 10, duration: 0.05, yoyo: true, repeat: 3, ease: "none" }}, 2.7);
+    tl.to("#s5-ret", {{ opacity: 0.35, duration: 0.3 }}, 2.7);
+    tl.to("#s5-stage", {{ y: -50, opacity: 0, duration: 0.28, ease: "power2.in" }}, 3.0);""")
+
 
 # ---------------------------------------------------------------- S6 CTA 17.1-20.0 (2.9s) — ends on a hold, no exit
 write(6, 2.9, """
@@ -245,12 +249,11 @@ write(6, 2.9, """
           <div class="tick"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#102945" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path id="s6-chk" d="M7 19 L15 27 L30 9"/></svg></div></div>
       </div>
     </div></div>""", """
-    tl.fromTo("#s6-chip", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.05);
+    tl.fromTo("#s6-chip", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.1);
     tl.fromTo("#s6-t .ln:nth-child(1)>span", { yPercent: 115 }, { yPercent: 0, duration: 0.5, ease: "power4.out" }, 0.1);
-    tl.fromTo("#s6-t .ln:nth-child(2)>span", { yPercent: 115 }, { yPercent: 0, duration: 0.5, ease: "power4.out" }, 0.4);
-    tl.fromTo("#s6-card", { y: 110, opacity: 0, scale: 0.95 }, { y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 0.6);
-    tl.fromTo("#s6-r2", { scale: 0.96 }, { scale: 1.03, duration: 0.3, ease: "power2.out" }, 1.1);
-    tl.fromTo("#s6-chk", { strokeDasharray: 40, strokeDashoffset: 40 }, { strokeDashoffset: 0, duration: 0.35, ease: "power2.out" }, 1.2);
-""")
+    tl.fromTo("#s6-t .ln:nth-child(2)>span", { yPercent: 115 }, { yPercent: 0, duration: 0.5, ease: "power4.out" }, 1.1);
+    tl.fromTo("#s6-card", { y: 110, opacity: 0, scale: 0.95 }, { y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 1.2);
+    tl.fromTo("#s6-r2", { scale: 0.96 }, { scale: 1.03, duration: 0.3, ease: "power2.out" }, 1.9);
+    tl.fromTo("#s6-chk", { strokeDasharray: 40, strokeDashoffset: 40 }, { strokeDashoffset: 0, duration: 0.35, ease: "power2.out" }, 2.0);""")
 
 print("wrote", sorted(p.name for p in OUT.glob("s*.html")))

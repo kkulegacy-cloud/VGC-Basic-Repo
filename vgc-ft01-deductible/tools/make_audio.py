@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Procedural soundtrack + SFX for VGC-FT01 (no samples, no external services).
-Outputs project/assets/audio/music.wav and sfx.wav (44.1 kHz, 16-bit stereo, 20.0 s).
+Outputs project/assets/audio/music.wav and sfx.wav (44.1 kHz, 16-bit stereo, 26.0 s). Ducks under the VO (speech windows measured from the VO with ffmpeg silencedetect).
 Cue times mirror the scene timings in project/index.html (single source: CUES below)."""
 import wave, pathlib
 import numpy as np
 
 SR = 44100
-DUR = 20.0
+DUR = 26.0
 N = int(SR * DUR)
 OUT = pathlib.Path(__file__).resolve().parent.parent / "project" / "assets" / "audio"
 OUT.mkdir(parents=True, exist_ok=True)
@@ -60,34 +60,26 @@ def soft_swell(dur=1.6):
     y = sum(np.sin(2 * np.pi * f * t) for f in c) / len(c)
     return y * np.sin(np.pi * np.clip(t / dur, 0, 1)) ** 2 * 0.5
 
-# absolute cue times (s): scene starts 0 / 3.0 / 5.3 / 9.5 / 14.1 / 17.1
+# absolute cue times (s): scene starts 0 / 3.7 / 6.0 / 11.8 / 19.4 / 22.7. Whooshes sit in VO pauses.
 CUES = [
-    ("tap", 0.00, 0.5, -0.2),   # S1 card in
-    ("whoosh", 0.00, 0.45, 0.0),
-    ("pop", 1.70, 0.7, 0.2),    # S1 coin
-    ("pop", 2.00, 0.85, 0.0),   # S1 "?"
-    ("whoosh", 2.72, 0.5, 0.0),
-    ("whoosh", 3.00, 0.6, 0.0),  # S2 enter
-    ("pop", 3.70, 0.85, 0.0),    # "deductible."
-    ("tap", 4.10, 0.4, 0.0),     # underline
-    ("whoosh", 5.02, 0.45, 0.0),
-    ("whoosh", 5.30, 0.5, -0.1),  # S3
-    ("tap", 6.20, 0.55, -0.2),    # step 1
-    ("tap", 7.60, 0.55, 0.2),     # step 2
-    ("whoosh", 9.22, 0.45, 0.0),
-    ("whoosh", 9.50, 0.5, 0.0),   # S4
-    ("pop", 10.00, 0.6, 0.0),     # RM5,000 lands
-    ("tap", 10.10, 0.3, 0.0),
-    ("tap", 11.40, 0.5, -0.2),    # fill A
-    ("tap", 12.50, 0.5, 0.2),     # fill B
-    ("whoosh", 13.82, 0.45, 0.0),
-    ("whoosh", 14.10, 0.5, 0.0),  # S5
-    ("riser", 14.85, 0.8, 0.0),
-    ("impact", 15.60, 0.9, 0.0),  # slash lands
-    ("whoosh", 16.85, 0.45, 0.0),
-    ("whoosh", 17.10, 0.5, 0.0),  # S6
-    ("pop", 18.30, 0.7, 0.0),     # tick
-    ("swell", 18.20, 0.5, 0.0),
+    ("tap", 0.00, 0.35, -0.2),
+    ("pop", 2.50, 0.6, 0.2),     # S1 coin
+    ("pop", 3.00, 0.7, 0.0),     # S1 "?"
+    ("whoosh", 3.40, 0.6, 0.0),  # pause 3.26-3.82 -> S2
+    ("pop", 4.65, 0.6, 0.0),     # "deductible."
+    ("tap", 5.30, 0.35, 0.0),
+    ("whoosh", 5.45, 0.6, 0.0),  # pause 5.46-5.95 -> S3
+    ("tap", 7.70, 0.45, -0.2),   # step 1
+    ("tap", 9.30, 0.45, 0.2),    # step 2
+    ("whoosh", 11.35, 0.6, 0.0), # pause 11.43-11.92 -> S4
+    ("pop", 14.10, 0.55, 0.0),   # RM5,000 lands
+    ("tap", 14.95, 0.45, -0.2),  # fill A
+    ("tap", 16.95, 0.45, 0.2),   # fill B
+    ("whoosh", 19.15, 0.6, 0.0), # pause 19.32-19.73 -> S5
+    ("impact", 21.85, 0.35, 0.0),# slash
+    ("whoosh", 22.40, 0.6, 0.0), # pause 22.43-22.82 -> S6
+    ("pop", 24.70, 0.5, 0.0),    # tick
+    ("swell", 24.90, 0.4, 0.0),
 ]
 sfx = np.zeros((2, N))
 makers = {"tap": tap, "pop": pop, "whoosh": whoosh, "riser": riser, "impact": impact, "swell": soft_swell}
@@ -104,11 +96,11 @@ for kind, at, g, pan in CUES:
 BPM = 90; beat = 60 / BPM
 def mtof(m): return 440.0 * 2 ** ((m - 69) / 12)
 CHORDS = [  # (start, end, root midi, chord tones)
-    (0.0, 5.3, 45, [57, 60, 64, 67, 71]),    # Am9
-    (5.3, 9.5, 41, [53, 57, 60, 64, 67]),    # Fmaj9
-    (9.5, 14.1, 48, [55, 60, 64, 67, 71]),   # Cmaj7
-    (14.1, 17.1, 43, [55, 59, 62, 66, 69]),  # G6/9
-    (17.1, 20.0, 45, [57, 60, 64, 67, 71]),  # Am9 resolve
+    (0.0, 6.0, 45, [57, 60, 64, 67, 71]),     # Am9
+    (6.0, 11.8, 41, [53, 57, 60, 64, 67]),    # Fmaj9
+    (11.8, 19.4, 48, [55, 60, 64, 67, 71]),   # Cmaj7
+    (19.4, 22.7, 43, [55, 59, 62, 66, 69]),   # G6/9
+    (22.7, 26.0, 45, [57, 60, 64, 67, 71]),   # Am9 resolve
 ]
 music = np.zeros((2, N)); t = t_of(N)
 def pad_voice(f, det):
@@ -136,21 +128,28 @@ def pluck(f):
     return (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * 2 * f * tt)) * env_ad(n, 0.004, 0.22)
 step = beat / 2
 k = 0
-tm = 5.3
-while tm < 18.0:
+tm = 6.0
+while tm < 24.0:
     for (s, e, root, tones) in CHORDS:
         if s <= tm < e:
             arp = [tones[1], tones[2], tones[3], tones[4], tones[3], tones[2]]
-            m = arp[k % len(arp)] + (12 if tm > 9.5 else 0)
-            lvl = 0.05 if tm < 9.5 else 0.07
-            if tm > 17.1: lvl *= max(0.0, 1 - (tm - 17.1) / 0.9)
+            m = arp[k % len(arp)] + (12 if tm > 11.8 else 0)
+            lvl = 0.05 if tm < 11.8 else 0.07
+            if tm > 22.7: lvl *= max(0.0, 1 - (tm - 22.7) / 1.2)
             place(music, pluck(mtof(m)), tm, lvl, pan=(-0.3 if k % 2 else 0.3))
     k += 1; tm += step
 # air movement: low filtered noise bed
 air = lp(rng.standard_normal(N), 900) * 0.012 * (0.6 + 0.4 * np.sin(2 * np.pi * t / 8.0))
 music[0] += air; music[1] += air
 # fade out last 0.8 s
-fade = np.clip((DUR - t) / 0.8, 0, 1); music *= fade; sfx *= fade
+# VO ducking: speech windows (VO silencedetect, noise -38 dB, d>=0.18 s)
+SPEECH = [(0,1.03),(1.45,3.26),(3.82,5.46),(5.95,11.43),(11.92,14.33),(14.80,16.60),(16.84,19.32),(19.73,20.63),(20.93,22.43),(22.82,25.10)]
+mask = np.zeros(N)
+for a_, b_ in SPEECH: mask[int(a_*SR):int(b_*SR)] = 1.0
+mask = lp(mask, 6.0)  # ~25 ms-scale smoothing, no clicks
+music *= (1.0 - 0.62 * mask)   # music -8.4 dB under speech
+sfx *= (1.0 - 0.45 * mask)     # SFX -5 dB under speech
+fade = np.clip((DUR - t) / 1.0, 0, 1); music *= fade; sfx *= fade
 
 def finalize(x, peak_db):
     pk = np.abs(x).max(); x = x / pk * (10 ** (peak_db / 20)); return x

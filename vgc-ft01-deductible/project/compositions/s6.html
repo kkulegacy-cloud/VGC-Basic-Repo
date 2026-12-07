@@ -46,13 +46,12 @@
   <script>
     const tl = gsap.timeline({ paused: true });
 
-    tl.fromTo("#s6-chip", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.05);
+    tl.fromTo("#s6-chip", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.1);
     tl.fromTo("#s6-t .ln:nth-child(1)>span", { yPercent: 115 }, { yPercent: 0, duration: 0.5, ease: "power4.out" }, 0.1);
-    tl.fromTo("#s6-t .ln:nth-child(2)>span", { yPercent: 115 }, { yPercent: 0, duration: 0.5, ease: "power4.out" }, 0.4);
-    tl.fromTo("#s6-card", { y: 110, opacity: 0, scale: 0.95 }, { y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 0.6);
-    tl.fromTo("#s6-r2", { scale: 0.96 }, { scale: 1.03, duration: 0.3, ease: "power2.out" }, 1.1);
-    tl.fromTo("#s6-chk", { strokeDasharray: 40, strokeDashoffset: 40 }, { strokeDashoffset: 0, duration: 0.35, ease: "power2.out" }, 1.2);
-
+    tl.fromTo("#s6-t .ln:nth-child(2)>span", { yPercent: 115 }, { yPercent: 0, duration: 0.5, ease: "power4.out" }, 1.1);
+    tl.fromTo("#s6-card", { y: 110, opacity: 0, scale: 0.95 }, { y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 1.2);
+    tl.fromTo("#s6-r2", { scale: 0.96 }, { scale: 1.03, duration: 0.3, ease: "power2.out" }, 1.9);
+    tl.fromTo("#s6-chk", { strokeDasharray: 40, strokeDashoffset: 40 }, { strokeDashoffset: 0, duration: 0.35, ease: "power2.out" }, 2.0);
     window.__timelines["s6"] = tl;
   </script>
 </template>

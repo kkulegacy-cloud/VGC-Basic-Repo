@@ -43,14 +43,14 @@
   <script>
     const tl = gsap.timeline({ paused: true });
 
-    tl.fromTo("#s5-chip", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.05);
-    tl.fromTo("#s5-a .ln>span", { yPercent: 115 }, { yPercent: 0, duration: 0.5, ease: "power4.out" }, 0.1);
-    tl.fromTo("#s5-tile", { y: 100, opacity: 0, scale: 0.94 }, { y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 0.5);
-    tl.fromTo("#s5-b .ln>span", { yPercent: 115 }, { yPercent: 0, duration: 0.5, ease: "power4.out" }, 1.0);
-    tl.fromTo("#s5-slash", { strokeDasharray: 290, strokeDashoffset: 290 }, { strokeDashoffset: 0, duration: 0.3, ease: "power3.in" }, 1.5);
-    tl.to("#s5-tile", { x: 10, duration: 0.05, yoyo: true, repeat: 3, ease: "none" }, 1.8);
-    tl.to("#s5-ret", { opacity: 0.35, duration: 0.3 }, 1.8);
-    tl.to("#s5-stage", { y: -50, opacity: 0, duration: 0.28, ease: "power2.in" }, 2.72);
+    tl.fromTo("#s5-chip", { y: -20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.fromTo("#s5-a .ln>span", { yPercent: 115 }, { yPercent: 0, duration: 0.5, ease: "power4.out" }, 0.3);
+    tl.fromTo("#s5-tile", { y: 100, opacity: 0, scale: 0.94 }, { y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 0.7);
+    tl.fromTo("#s5-b .ln>span", { yPercent: 115 }, { yPercent: 0, duration: 0.5, ease: "power4.out" }, 1.5);
+    tl.fromTo("#s5-slash", { strokeDasharray: 290, strokeDashoffset: 290 }, { strokeDashoffset: 0, duration: 0.3, ease: "power3.in" }, 2.4);
+    tl.to("#s5-tile", { x: 10, duration: 0.05, yoyo: true, repeat: 3, ease: "none" }, 2.7);
+    tl.to("#s5-ret", { opacity: 0.35, duration: 0.3 }, 2.7);
+    tl.to("#s5-stage", { y: -50, opacity: 0, duration: 0.28, ease: "power2.in" }, 3.0);
     window.__timelines["s5"] = tl;
   </script>
 </template>

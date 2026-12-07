@@ -60,13 +60,12 @@
 
     tl.fromTo("#s1-card", { x: -90, opacity: 1 }, { x: 0, opacity: 1, duration: 0.55, ease: "power3.out" }, 0);
     tl.fromTo("#s1-h .ln:nth-child(1)>span", { yPercent: 0 }, { yPercent: 0, duration: 0.01 }, 0.0);
-    tl.fromTo("#s1-h .ln:nth-child(2)>span", { yPercent: 115 }, { yPercent: 0, duration: 0.45, ease: "power4.out" }, 0.5);
-    tl.fromTo("#s1-h .ln:nth-child(3)>span", { yPercent: 115 }, { yPercent: 0, duration: 0.45, ease: "power4.out" }, 0.95);
-    tl.fromTo("#s1-pay", { x: 160, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 1.5);
-    tl.fromTo("#s1-coin", { scale: 0.4 }, { scale: 1, duration: 0.4, ease: "back.out(2.2)" }, 1.7);
-    tl.fromTo("#s1-q", { scale: 0, rotation: -20, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.45, ease: "back.out(2.6)" }, 2.0);
-    tl.to("#s1-q", { scale: 1.12, duration: 0.2, yoyo: true, repeat: 1, ease: "sine.inOut" }, 2.5);
-    tl.to("#s1-stage", { y: -50, opacity: 0, duration: 0.28, ease: "power2.in" }, 2.7);
+    tl.fromTo("#s1-h .ln:nth-child(2)>span", { yPercent: 115 }, { yPercent: 0, duration: 0.45, ease: "power4.out" }, 1.4);
+    tl.fromTo("#s1-h .ln:nth-child(3)>span", { yPercent: 115 }, { yPercent: 0, duration: 0.45, ease: "power4.out" }, 2.5);
+    tl.fromTo("#s1-pay", { x: 160, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 2.3);
+    tl.fromTo("#s1-coin", { scale: 0.4 }, { scale: 1, duration: 0.4, ease: "back.out(2.2)" }, 2.5);
+    tl.fromTo("#s1-q", { scale: 0, rotation: -20, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.45, ease: "back.out(2.6)" }, 3.0);
+    tl.to("#s1-stage", { y: -50, opacity: 0, duration: 0.28, ease: "power2.in" }, 3.4);
     window.__timelines["s1"] = tl;
   </script>
 </template>
